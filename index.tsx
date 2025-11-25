@@ -1,7 +1,9 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
-import { LocalizationProvider } from './src/contexts/LocalizationContext';
+
+// ✅ جميع الـ Contexts
+import { LocalizationProvider } from './contexts/LocalizationContext';
 import { HistoryProvider } from './contexts/HistoryContext';
 import { ToastProvider } from './contexts/ToastContext';
 import { LoadingProvider } from './contexts/LoadingContext';
@@ -25,3 +27,4 @@ root.render(
     </LocalizationProvider>
   </React.StrictMode>
 );
+
